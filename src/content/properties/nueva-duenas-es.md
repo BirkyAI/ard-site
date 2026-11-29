@@ -28,6 +28,10 @@ gallery:
   - "/images/properties/nueva-duenas/13.jpg"
   - "/images/properties/nueva-duenas/14.jpg"
   - "/images/properties/nueva-duenas/15.jpg"
+  - "/images/properties/nueva-duenas/16.jpg"
+  - "/images/properties/nueva-duenas/17.jpg"
+  - "/images/properties/nueva-duenas/18.jpg"
+  - "/images/properties/nueva-duenas/19.jpg"
 ---
 
 ## Acerca de Esta Propiedad
