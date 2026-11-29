@@ -46,7 +46,7 @@ Floors and finishing details are scheduled to be completed by January, with deli
 - **Spanish Colonial style**
 - **In Condominium Portal de las Rosas 2**
 
-The pre-sale price is US$265,000 now, and rises to US$275,000 in January 2027. Source: Sergio Arq. Castañeda.
+The pre-sale price is US$265,000 now, and rises to US$275,000 in January 2027.
 
 ## Location
 

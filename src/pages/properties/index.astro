@@ -16,6 +16,36 @@ const rentals = [...rentalsOrder.map(id => rentalsRaw.find(p => p.id === id)).fi
     </div>
   </section>
 
+  <section class="content-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">For Sale</div>
+        <h2 class="section-title">Properties for Sale</h2>
+        <p class="section-subtitle">Colonial homes, modern apartments, and land opportunities in and around Antigua Guatemala.</p>
+      </div>
+      <div class="grid-3">
+        {forSale.map(p => (
+          <a href={`/properties/${p.id}/`} class="property-card">
+            <div class="property-card__image" >
+              <img src={p.data.image} alt={p.data.alt} loading="lazy" width="400" height="300">
+              <div class="property-card__badge">{p.data.badge}</div>
+            </div>
+            <div class="property-card__content">
+              <div class="property-card__location">{p.data.location}</div>
+              <h2 class="property-card__title">{p.data.title}</h2>
+              <div class="property-card__details">
+                {p.data.beds > 0 && <span>{p.data.beds} Beds</span>}
+                {p.data.baths > 0 && <span>{p.data.baths} Baths</span>}
+                {p.data.area && p.data.area !== 'N/A' && <span>{p.data.area}</span>}
+              </div>
+              <div class="property-card__price">{p.data.price ? `$${p.data.price.toLocaleString()}` : (p.data.priceLabel || '')}</div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
   {rentals.length > 0 && (
     <section class="content-section">
       <div class="container">
@@ -47,34 +77,4 @@ const rentals = [...rentalsOrder.map(id => rentalsRaw.find(p => p.id === id)).fi
       </div>
     </section>
   )}
-
-  <section class="content-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">For Sale</div>
-        <h2 class="section-title">Properties for Sale</h2>
-        <p class="section-subtitle">Colonial homes, modern apartments, and land opportunities in and around Antigua Guatemala.</p>
-      </div>
-      <div class="grid-3">
-        {forSale.map(p => (
-          <a href={`/properties/${p.id}/`} class="property-card">
-            <div class="property-card__image" >
-              <img src={p.data.image} alt={p.data.alt} loading="lazy" width="400" height="300">
-              <div class="property-card__badge">{p.data.badge}</div>
-            </div>
-            <div class="property-card__content">
-              <div class="property-card__location">{p.data.location}</div>
-              <h2 class="property-card__title">{p.data.title}</h2>
-              <div class="property-card__details">
-                {p.data.beds > 0 && <span>{p.data.beds} Beds</span>}
-                {p.data.baths > 0 && <span>{p.data.baths} Baths</span>}
-                {p.data.area && p.data.area !== 'N/A' && <span>{p.data.area}</span>}
-              </div>
-              <div class="property-card__price">{p.data.price ? `$${p.data.price.toLocaleString()}` : (p.data.priceLabel || '')}</div>
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
 </BaseLayout>

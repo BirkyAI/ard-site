@@ -47,7 +47,7 @@ Los pisos y los detalles de acabado están programados para completarse en enero
 - **Estilo colonial español**
 - **En el Condominio Portal de las Rosas 2**
 
-El precio de preventa es de US$265,000 ahora, y sube a US$275,000 en enero de 2027. Fuente: Sergio Arq. Castañeda.
+El precio de preventa es de US$265,000 ahora, y sube a US$275,000 en enero de 2027.
 
 ## Ubicación
 
