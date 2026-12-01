@@ -70,7 +70,7 @@ Aquí es donde los expatriados tienen el mayor ajuste. Guatemala todavía es una
 
 ## Entendiendo el quetzal y los tipos de cambio
 
-El quetzal guatemalteco (GTQ) ha sido relativamente estable frente al dólar estadounidense en los últimos años. A mediados de 2026, la tasa ronda los **Q7.63 por $1 USD**.
+El quetzal guatemalteco (GTQ) ha sido relativamente estable frente al dólar estadounidense en los últimos años. A diciembre de 2026, la tasa ronda los **Q7.65 por $1 USD**.
 
 **Dónde cambiar dinero:**
 - **Bancos**, lo más seguro, pero no siempre con las mejores tasas
@@ -104,11 +104,33 @@ Presupuesten Q5,000–Q8,000 ($650–$1,050 USD) al mes para una pareja que come
 ### Fondos de emergencia
 Mantené al menos una cuenta bancaria extranjera activa con lo suficiente para un vuelo de regreso y unos meses de gastos. Tener una cuenta de Wise o Revolut como respaldo significa que nunca te quedarás sin acceso a tu dinero, incluso si hay un problema temporal con tu cuenta local.
 
+## Pagar una Compra de Propiedad Desde el Extranjero
+
+Comprar una casa es la única vez que movés una suma lo bastante grande para que la diferencia de comisiones y tipo de cambio importe. Para el anticipo o el pago de cierre de una propiedad, planificá la transferencia con días de anticipación y dejá que tu abogado coordine el lado receptor:
+
+- **Usá una transferencia SWIFT para el anticipo.** Una cuenta de escrow o de fideicomiso de abogado espera una transferencia bancaria, no un envío desde una billetera digital. Presupuestá la comisión de envío de $25 a $50 y la comisión de recepción local, y confirmá por escrito con tu abogado la cuenta exacta y el código SWIFT.
+- **Cambiá en una casa de cambio para montos menores.** Para sumas diarias menores a $5,000, un servicio de tipo de cambio como Wise suele superar a una transferencia bancaria, y el dinero llega en uno a dos días hábiles.
+- **Mantené el rastro documental.** Los bancos guatemaltecos marcan los ingresos grandes, así que tené listo tu contrato de compraventa y los documentos del origen de los fondos. Un expediente limpio es la diferencia entre una transferencia de dos días y un congelamiento de dos semanas.
+
 ## Configurar pagos móviles
 
 Guatemala está adoptando gradualmente las plataformas de pago móvil. **Tigo Money** y **Mi Cash** son los más populares, permitiéndote pagar facturas, transferir dinero a otros usuarios e incluso comprar en algunos comercios usando tu teléfono. Están vinculados a tu número de teléfono en lugar de una cuenta bancaria, haciéndolos accesibles incluso antes de que tu cuenta bancaria esté completamente configurada.
 
 La mayoría de los expatriados encuentran que durante los primeros meses desarrollan un ritmo: banco extranjero o Wise para recibir ingresos, banco local para gastos diarios, y efectivo para todo lo que la economía formal todavía no alcanza.
+
+## Preguntas Frecuentes Sobre Banca en Guatemala
+
+**¿Puede un extranjero abrir una cuenta bancaria en Guatemala sin residencia?**
+Sí. No necesitás residencia para abrir una cuenta, pero sí un pasaporte válido, comprobante de ingresos, comprobante de domicilio y a menudo una referencia local. Calculá que el proceso toma de una a tres semanas.
+
+**¿Cuál es el tipo de cambio del dólar al quetzal ahora mismo?**
+A diciembre de 2026 la tasa ronda los Q7.65 por $1 USD. El quetzal ha sido estable durante años, así que una tasa que planeás hoy seguirá siendo cercana en un mes.
+
+**¿Conviene más usar Wise o una transferencia bancaria para enviar dinero a Guatemala?**
+Para transferencias menores a $5,000, Wise suele ser más barato y más rápido. Para un anticipo de propiedad o cualquier suma grande, usá una transferencia bancaria SWIFT directa a la cuenta de escrow o del abogado.
+
+**¿Pago impuestos guatemaltecos sobre mi pensión extranjera o mi ingreso remoto?**
+En general no. Guatemala grava los ingresos generados dentro del país, así que la renta local o la ganancia de un negocio sí se gravan, mientras que una pensión de EE.UU., el seguro social extranjero o un salario remoto para un empleador extranjero por lo general no. Confirmá tu caso con un profesional fiscal.
 
 ## Obtener ayuda con tus finanzas en Antigua
 

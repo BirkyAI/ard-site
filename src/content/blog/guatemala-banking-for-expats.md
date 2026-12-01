@@ -69,7 +69,7 @@ This is where expats have the biggest adjustment. Guatemala is still heavily cas
 
 ## Understanding the Quetzal and Exchange Rates
 
-The Guatemalan quetzal (GTQ) has been relatively stable against the US dollar in recent years. As of mid-2026, the rate hovers around **Q7.63 per $1 USD**.
+The Guatemalan quetzal (GTQ) has been relatively stable against the US dollar in recent years. As of December 2026, the rate hovers around **Q7.65 per $1 USD**.
 
 **Where to exchange money:**
 - **Banks**, safest, but not always the best rates
@@ -103,11 +103,33 @@ Budget Q5,000–Q8,000 ($650–$1,050 USD) per month for a couple eating a mix o
 ### Emergency Funds
 Keep at least one foreign bank account active with enough for a return flight and a few months of expenses. Having a Wise or Revolut account as a backup means you're never locked out of your money, even if there's a temporary issue with your local account.
 
+## Paying for a Property Purchase From Abroad
+
+Buying a home is the one time you move a sum large enough that the fee and rate differences matter. For a property deposit or closing payment, plan the transfer days in advance and let your lawyer coordinate the receiving side:
+
+- **Use a SWIFT wire for the deposit.** A property escrow or attorney trust account expects a bank wire, not a wallet transfer. Budget the $25 to $50 sending fee and the local receiving fee, and confirm the exact account and SWIFT code with your attorney in writing.
+- **Convert at a casa de cambio for smaller amounts.** For day-to-day sums under $5,000, a rate service such as Wise usually beats a bank wire, and the money lands in one to two business days.
+- **Keep the paper trail.** Guatemalan banks flag large inflows, so keep your purchase contract and your source-of-funds documents ready. A clean file is the difference between a two-day transfer and a two-week freeze.
+
 ## Setting Up Mobile Payments
 
 Guatemala is slowly adopting mobile payment platforms. **Tigo Money** and **Mi Cash** are the most popular, allowing you to pay bills, transfer money to other users, and even buy from some merchants using your phone. They're linked to your phone number rather than a bank account, making them accessible even before your bank account is fully set up.
 
 Most expats find that within the first few months, they develop a rhythm: foreign bank or Wise for receiving income, local bank for daily expenses, and cash for everything the formal economy doesn't quite reach yet.
+
+## Frequently Asked Questions About Banking in Guatemala
+
+**Can a foreigner open a bank account in Guatemala without residency?**
+Yes. You do not need residency to open an account, but you will need a valid passport, proof of income, proof of address and often a local reference. Expect the process to take one to three weeks.
+
+**What is the USD to quetzal exchange rate right now?**
+As of December 2026 the rate sits around Q7.65 per $1 USD. The quetzal has been stable for years, so a rate you plan around today will still be close in a month.
+
+**Is it better to use Wise or a bank wire to send money to Guatemala?**
+For transfers under $5,000, Wise is usually cheaper and faster. For a property deposit or any large sum, use a SWIFT bank wire straight to the escrow or attorney account.
+
+**Do I pay Guatemalan tax on my foreign pension or remote income?**
+Generally no. Guatemala taxes income earned inside the country, so local rent or business profit is taxed, while a US pension, foreign social security or remote salary for a foreign employer usually is not. Confirm your own case with a tax professional.
 
 ## Getting Help With Your Finances in Antigua
 

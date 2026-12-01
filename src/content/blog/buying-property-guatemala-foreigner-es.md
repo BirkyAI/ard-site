@@ -91,7 +91,7 @@ El cierre implica firmar la escritura pública ante un notario guatemalteco. El 
 
 En el cierre, pagarás el saldo restante más:
 
-- **Impuesto de transferencia (IVA):** Guatemala cobra un 5% de impuesto de transferencia sobre el valor declarado de la propiedad. Tradicionalmente se divide en partes iguales entre comprador y vendedor (2.5% cada uno), aunque esto es negociable.
+- **Impuesto de transferencia:** Guatemala cobra un 3% de impuesto de timbres fiscales sobre la venta de una propiedad existente, calculado sobre el mayor entre el precio de venta o el valor registrado. Tradicionalmente se negocia entre comprador y vendedor, así que acuerda por escrito quién lo paga. La única excepción es una obra nueva comprada directamente al desarrollador, donde la primera venta lleva 12% de IVA.
 - **Honorarios notariales:** Típicamente del 0.5 al 1% del valor de la transacción.
 - **Cuotas de registro:** Una cuota menor para registrar la nueva escritura ante el Registro de la Propiedad.
 
@@ -106,15 +106,26 @@ Aquí un desglose realista para un comprador extranjero:
 | Concepto | Rango Típico |
 |----------|-------------|
 | Precio de compra | $80,000 – $500,000 (Antigua) |
-| Impuesto de transferencia (parte del comprador) | 2.5% del valor declarado |
+| Impuesto de transferencia (timbres fiscales, negociable) | 3% del valor declarado o registrado |
 | Honorarios notariales | 0.5 – 1% |
 | Honorarios de abogado | $800 – $2,500 |
 | Búsqueda de título y debida diligencia | $300 – $800 |
 | Levantamiento topográfico | $200 – $500 |
 | Cuotas de registro | $50 – $200 |
-| **Total de costos de cierre** | **~4–5% del precio de compra** |
+| **Total de costos de cierre** | **~2–5% del precio de compra** |
 
 Los impuestos prediales anuales son notablemente bajos, a menudo entre $200 y $800 al año para una casa estándar en Antigua.
+
+## ¿Cuánto Tiempo Toma Comprar Propiedad en Guatemala?
+
+La mayoría de los compradores extranjeros cierran en **seis a doce semanas** desde la oferta aceptada hasta la escritura registrada. Este es un cronograma realista:
+
+- **Semana 0:** Oferta aceptada y promesa de compraventa firmada, con un anticipo del 10 al 20%.
+- **Semanas 1 a 4:** El abogado realiza la búsqueda en el registro, el levantamiento y las verificaciones municipales (debida diligencia).
+- **Semanas 4 a 6:** Se firma la escritura pública ante notario una vez que la debida diligencia resulta favorable.
+- **Semanas 6 a 12:** El notario presenta la escritura y el Registro de la Propiedad emite la certificación de propiedad.
+
+Las compras al contado avanzan más rápido porque no hay prestamista involucrado. Si la propiedad está en manos de una sociedad guatemalteca, o el vendedor está en el extranjero y firma por poder, suma de dos a cuatro semanas.
 
 ## Errores Comunes de los Compradores Extranjeros
 
@@ -157,9 +168,23 @@ La antigua capital colonial se ubica justo al sur de Antigua con un ritmo relaja
 
 ## Implicaciones Fiscales para Propietarios Extranjeros
 
-Guatemala grava la propiedad basándose en el valor registrado, no en el valor de mercado. El impuesto anual de predial es típicamente del 0.5 al 1% del valor registrado. No existe retención de impuesto sobre ganancias de capital para extranjeros, las ganancias se gravan como ingreso regular a una tasa fija. Consulta con un profesional fiscal tanto en Guatemala como en tu país de origen para optimizar tu situación tributaria.
+Guatemala grava la propiedad basándose en el valor fiscal registrado, no en el valor de mercado. El impuesto anual IUSI solía ir del 0.2% al 0.9% de ese valor registrado según el tramo. Una reforma de 2026 (Decreto 18-2026) fijó la tasa para viviendas, uso residencial y mixto en 0% a partir del 26 de noviembre de 2026, mientras que la propiedad comercial y otros usos paga 3% hasta Q500,000, 6% hasta Q1,000,000 y 9% por encima. Las ganancias de una venta se gravan como ingreso a una tasa fija del 10% para no comerciantes, y un cambio de 2026 exime las ganancias de personas individuales en ventas de inmuebles a partir del 1 de enero de 2027. Consulta con un profesional fiscal tanto en Guatemala como en tu país de origen para planificar con tiempo.
 
 Los ingresos por alquiler generados en Guatemala están sujetos al impuesto local sobre la renta. Si operas un alquiler a corto plazo, también necesitarás registrarte ante el SAT y cobrar los impuestos aplicables a los huéspedes.
+
+## Preguntas Frecuentes Sobre Comprar Propiedad en Guatemala
+
+**¿Puede un extranjero ser dueño directo de una propiedad en Guatemala?**
+Sí. Los extranjeros obtienen título de propiedad plena a su propio nombre con los mismos derechos que un ciudadano guatemalteco. Los únicos límites aplican a la franja fronteriza de 15 kilómetros y la reserva costera, y ninguno afecta a Antigua Guatemala.
+
+**¿Cuál es el impuesto de transferencia de propiedad en Guatemala?**
+Una reventa lleva un 3% de impuesto de timbres fiscales sobre el mayor entre el precio de venta o el valor registrado, negociado entre las partes. Comprar una obra nueva directamente al desarrollador es el único caso gravado con 12% de IVA.
+
+**¿Se paga impuesto predial anual en Guatemala?**
+Sí, el impuesto IUSI se cobra sobre el valor fiscal registrado, no sobre el valor de mercado. Tras el Decreto 18-2026, las viviendas, el uso residencial y mixto pagan una tasa del 0% a partir del 26 de noviembre de 2026, mientras que la propiedad comercial paga del 3% al 9% según el valor.
+
+**¿Puedo comprar propiedad en Guatemala sin visitarla primero?**
+Sí. Un poder notarial permite a tu abogado firmar la promesa y la escritura en tu nombre, y muchos compradores completan la compra de forma remota. Aun así, muchos prefieren recorrer la propiedad antes, sobre todo con casas coloniales antiguas.
 
 ## ¿Listo para Comprar Propiedad en Antigua Guatemala?
 

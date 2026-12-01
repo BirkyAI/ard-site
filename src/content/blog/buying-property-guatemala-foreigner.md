@@ -90,7 +90,7 @@ Closing involves signing the escritura pública (public deed) before a Guatemala
 
 At closing, you'll pay the remaining balance plus:
 
-- **Transfer tax (IVA):** Guatemala charges a 5% transfer tax on the declared property value. This is traditionally split equally between buyer and seller (2.5% each), though this is negotiable.
+- **Transfer tax:** Guatemala charges a 3% stamp tax (timbres fiscales) on the sale of an existing property, calculated on the higher of the sale price or the registered value. This is customarily negotiated between buyer and seller, so agree in writing who pays it. The one exception is a brand-new build bought directly from the developer, where the first sale carries 12% IVA instead.
 - **Notary fees:** Typically 0.5–1% of the transaction value.
 - **Registration fees:** A small fee to register the new deed with the Property Registry.
 
@@ -105,15 +105,26 @@ Here's a realistic breakdown for a foreign buyer:
 | Cost | Typical Range |
 |------|--------------|
 | Purchase price | $80,000 – $500,000 (Antigua) |
-| Transfer tax (buyer's share) | 2.5% of declared value |
+| Transfer tax (resale stamp tax, negotiable) | 3% of declared or registered value |
 | Notary fees | 0.5 – 1% |
 | Attorney fees | $800 – $2,500 |
 | Title search & due diligence | $300 – $800 |
 | Survey | $200 – $500 |
 | Registration fees | $50 – $200 |
-| **Total closing costs** | **~4–5% of purchase price** |
+| **Total closing costs** | **~2–5% of purchase price** |
 
 Annual property taxes are remarkably low, often $200–$800 per year for a standard home in Antigua.
+
+## How Long Does Buying Property in Guatemala Take?
+
+Most foreign buyers close in **six to twelve weeks** from accepted offer to registered deed. Here is a realistic timeline:
+
+- **Week 0:** Offer accepted and promesa de compraventa signed, with a 10 to 20% deposit.
+- **Weeks 1 to 4:** Attorney runs the registry search, survey and municipal checks (due diligence).
+- **Weeks 4 to 6:** Escritura pública signed before a notary once due diligence clears.
+- **Weeks 6 to 12:** The notary files the deed and the Registro de la Propiedad issues the certification of ownership.
+
+Cash purchases move fastest because there is no lender involved. If the property is held by a Guatemalan corporation, or the seller is abroad and signs by power of attorney, add two to four weeks.
 
 ## Common Mistakes Foreign Buyers Make
 
@@ -156,9 +167,23 @@ The original colonial capital sits just south of Antigua with a relaxed pace and
 
 ## Tax Implications for Foreign Property Owners
 
-Guatemala taxes property based on registered value, not market value. Annual predial (property tax) is typically 0.5–1% of the registered value. There is no capital gains tax withholding for foreigners, gains are taxed as regular income at a flat rate. Consult with a tax professional in both Guatemala and your home country to optimize your tax position.
+Guatemala taxes property based on the registered fiscal value, not market value. The annual IUSI property tax used to run from 0.2% to 0.9% of that registered value depending on the band. A 2026 reform (Decreto 18-2026) set the rate for homes, residential and mixed-use property at 0% from November 26, 2026, while commercial and other property pays 3% up to Q500,000, 6% up to Q1,000,000 and 9% above that. Gains on a sale are taxed as income at a flat 10% rate for non-traders, and a 2026 change exempts individuals' gains on property sales from January 1, 2027. Consult with a tax professional in both Guatemala and your home country to plan ahead.
 
 Rental income earned in Guatemala is subject to local income tax. If you're operating a short-term rental, you'll also need to register with the SAT and collect applicable taxes from guests.
+
+## Frequently Asked Questions About Buying Property in Guatemala
+
+**Can a foreigner own property outright in Guatemala?**
+Yes. Foreigners hold fee simple title in their own name with the same rights as a Guatemalan citizen. The only limits apply to the 15-kilometre border strip and the coastal reserve, neither of which affects Antigua Guatemala.
+
+**What is the property transfer tax in Guatemala?**
+A resale carries a 3% stamp tax (timbres fiscales) on the higher of the sale price or the registered value, customarily negotiated between the parties. Buying a brand-new build directly from the developer is the one case taxed at 12% IVA instead.
+
+**Do you pay annual property tax in Guatemala?**
+Yes, the IUSI tax is charged on the registered fiscal value, not market value. Following Decreto 18-2026, homes, residential and mixed-use property pay a 0% rate from November 26, 2026, while commercial property pays 3% to 9% depending on value.
+
+**Can I buy property in Guatemala without visiting first?**
+Yes. A power of attorney lets your attorney sign the promesa and the escritura on your behalf, and many buyers complete the purchase remotely. Many still prefer to walk the property first, especially with older colonial homes.
 
 ## Ready to Buy Property in Antigua Guatemala?
 
