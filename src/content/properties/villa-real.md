@@ -45,7 +45,7 @@ gallery:
 
 ## About This Property
 
-Villa Real is a colonial contemporary home with stunning views of the volcanoes, in a privileged spot just minutes from Antigua Guatemala. This is "the colonial gem" of the area, a residence that blends the charm of traditional architecture with modern comfort, and it is expected to be ready in about four weeks.
+Villa Real is a colonial contemporary home with stunning views of the volcanoes, in a privileged spot just minutes from Antigua Guatemala. This is "the colonial gem" of the area, a residence that blends the charm of traditional architecture with modern comfort, and it is move-in ready.
 
 The design uses a subtle and elegant mix of translucent materials and enormous windows that both separate and connect the interior with the outside, making the most of the views of the three volcanoes. A living room on the second level sits in front of a large terrace, designed to keep those magical views from the residential front row.
 
@@ -64,7 +64,7 @@ Each bedroom includes its own walk-in closet and bathroom, and the master bedroo
 - **Parking** for up to 4 vehicles
 - **440 m² of construction** on two levels
 
-The asking price is US$660,000 plus taxes. The home is expected to be ready in approximately four weeks.
+The asking price is US$660,000 plus taxes. The home is move-in ready.
 
 ## Location
 

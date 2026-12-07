@@ -46,7 +46,7 @@ gallery:
 
 ## Acerca de Esta Propiedad
 
-Villa Real es una casa colonial contemporánea con impresionantes vistas a los volcanes, en un lugar privilegiado a solo minutos de Antigua Guatemala. Es "la joya colonial" de la zona, una residencia que combina el encanto de la arquitectura tradicional con la comodidad moderna, y se espera que esté lista en aproximadamente cuatro semanas.
+Villa Real es una casa colonial contemporánea con impresionantes vistas a los volcanes, en un lugar privilegiado a solo minutos de Antigua Guatemala. Es "la joya colonial" de la zona, una residencia que combina el encanto de la arquitectura tradicional con la comodidad moderna, y está lista para mudarse.
 
 El diseño usa una mezcla sutil y elegante de materiales translúcidos y enormes ventanales que separan y a la vez integran el interior con el exterior, aprovechando al máximo las vistas de los tres volcanes. La sala del segundo nivel está frente a una enorme terraza, pensada para mantener esas vistas mágicas desde la primera fila del residencial.
 
@@ -65,7 +65,7 @@ Cada habitación incluye su propio walk-in closet y baño privado, y la master b
 - **Parqueo** para hasta 4 vehículos
 - **440 m² de construcción** en dos niveles
 
-El precio de venta es de US$660,000 más impuestos. Se espera que la casa esté lista en aproximadamente cuatro semanas.
+El precio de venta es de US$660,000 más impuestos. La casa está lista para mudarse.
 
 ## Ubicación
 
