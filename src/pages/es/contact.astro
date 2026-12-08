@@ -43,6 +43,50 @@ const t = getTranslation('es');
               </select>
             </div>
             <div>
+              <label style="display:block;font-weight:500;margin-bottom:6px;font-size:14px;">¿Cuándo planeas mudarte?</label>
+              <select id="form-timeline" required style="width:100%;padding:12px 16px;border:2px solid var(--color-border);border-radius:10px;font-size:15px;background:white;">
+                <option value="" disabled selected>Selecciona tu cronograma</option>
+                <option value="En los próximos 3 meses">En los próximos 3 meses</option>
+                <option value="De 3 a 6 meses">De 3 a 6 meses</option>
+                <option value="De 6 a 12 meses">De 6 a 12 meses</option>
+                <option value="En un año o más">En un año o más</option>
+                <option value="Solo estoy explorando por ahora">Solo estoy explorando por ahora</option>
+              </select>
+            </div>
+            <div>
+              <label style="display:block;font-weight:500;margin-bottom:6px;font-size:14px;">Rango de presupuesto (en dólares)</label>
+              <select id="form-budget" required style="width:100%;padding:12px 16px;border:2px solid var(--color-border);border-radius:10px;font-size:15px;background:white;">
+                <option value="" disabled selected>Selecciona tu presupuesto</option>
+                <option value="Menos de $200,000">Menos de $200,000</option>
+                <option value="$200,000 a $500,000">$200,000 a $500,000</option>
+                <option value="$500,000 a $1,000,000">$500,000 a $1,000,000</option>
+                <option value="Más de $1,000,000">Más de $1,000,000</option>
+                <option value="Flexible / abierto a consejo">Flexible / abierto a consejo</option>
+              </select>
+            </div>
+            <div>
+              <label style="display:block;font-weight:500;margin-bottom:6px;font-size:14px;">Tipo de propiedad</label>
+              <select id="form-property-type" required style="width:100%;padding:12px 16px;border:2px solid var(--color-border);border-radius:10px;font-size:15px;background:white;">
+                <option value="" disabled selected>Selecciona un tipo de propiedad</option>
+                <option value="Casa / Villa">Casa / Villa</option>
+                <option value="Apartamento / Condominio">Apartamento / Condominio</option>
+                <option value="Terreno / Lote">Terreno / Lote</option>
+                <option value="Comercial">Comercial</option>
+                <option value="Aún no estoy seguro">Aún no estoy seguro</option>
+              </select>
+            </div>
+            <div>
+              <label style="display:block;font-weight:500;margin-bottom:6px;font-size:14px;">Zona preferida</label>
+              <select id="form-area" required style="width:100%;padding:12px 16px;border:2px solid var(--color-border);border-radius:10px;font-size:15px;background:white;">
+                <option value="" disabled selected>Selecciona una zona</option>
+                <option value="Centro de Antigua">Centro de Antigua</option>
+                <option value="Valle de Antigua">Valle de Antigua</option>
+                <option value="Lago de Atitlán">Lago de Atitlán</option>
+                <option value="En otro lugar de Guatemala">En otro lugar de Guatemala</option>
+                <option value="Flexible / abierto a consejo">Flexible / abierto a consejo</option>
+              </select>
+            </div>
+            <div>
               <label style="display:block;font-weight:500;margin-bottom:6px;font-size:14px;">Cuéntame más</label>
               <textarea id="form-message" rows="5" style="width:100%;padding:12px 16px;border:2px solid var(--color-border);border-radius:10px;font-size:15px;resize:vertical;background:white;" placeholder="¿Qué tipo de propiedad buscas? ¿Requisitos específicos?"></textarea>
             </div>
@@ -95,6 +139,10 @@ const t = getTranslation('es');
       const email = document.getElementById('form-email').value;
       const phone = document.getElementById('form-phone').value;
       const interest = document.getElementById('form-interest').value;
+      const timeline = document.getElementById('form-timeline').value;
+      const budget = document.getElementById('form-budget').value;
+      const propType = document.getElementById('form-property-type').value;
+      const area = document.getElementById('form-area').value;
       const message = document.getElementById('form-message').value;
       
       const interestLabels = {
@@ -106,7 +154,7 @@ const t = getTranslation('es');
         'no-seguro': 'No estoy seguro, necesito consejo'
       };
       
-      const text = `Hola Luna! Me gustaría contactarte.\n\nNombre: ${name}\nCorreo: ${email}\nTeléfono: ${phone}\nInterés: ${interestLabels[interest] || interest}\n\nMensaje: ${message}`;
+      const text = `Hola Luna! Me gustaría contactarte.\n\nNombre: ${name}\nCorreo: ${email}\nTeléfono: ${phone}\nInterés: ${interestLabels[interest] || interest}\nCronograma: ${timeline}\nPresupuesto: ${budget}\nTipo de propiedad: ${propType}\nZona: ${area}\n\nMensaje: ${message}`;
       
       window.open(`https://wa.me/50235716181?text=${encodeURIComponent(text)}`, '_blank');
     });
