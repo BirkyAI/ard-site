@@ -143,7 +143,7 @@ const t = getTranslation('es');
   </section>
 
   <script is:inline>
-    document.getElementById('contact-form-es').addEventListener('submit', function(e) {
+    document.getElementById('contact-form-es').addEventListener('submit', async function(e) {
       e.preventDefault();
       const name = document.getElementById('form-name').value;
       const email = document.getElementById('form-email').value;
@@ -165,10 +165,30 @@ const t = getTranslation('es');
         'no-seguro': 'No estoy seguro, necesito consejo'
       };
       
-      const text = `Hola Luna! Me gustaría contactarte.\n\nNombre: ${name}\nCorreo: ${email}\nTeléfono: ${phone}\nInterés: ${interestLabels[interest] || interest}\nCronograma: ${timeline}\nConexión: ${connection}\nPresupuesto: ${budget}\nTipo de propiedad: ${propType}\nZona: ${area}\n\nMensaje: ${message}`;
-      
-      window.open(`https://wa.me/50235716181?text=${encodeURIComponent(text)}`, '_blank');
-    });
+      const payload = {
+              name, email, phone,
+              interest: interestLabels[interest] || interest,
+              timeline, connection, budget, propType, area, message
+            };
+            const btn = e.target.querySelector('button[type="submit"]');
+            btn.disabled = true;
+            btn.textContent = 'Enviando...';
+            try {
+              const r = await fetch('/api/lead', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              });
+              const j = await r.json();
+              if (!j.ok) throw new Error('send failed');
+              document.getElementById('contact-form-es').innerHTML =
+                '<div style="text-align:center;padding:24px 0;"><h3 style="font-size:20px;margin-bottom:8px;">¡Gracias! Tu mensaje está en camino.</h3><p style="color:var(--color-text-secondary);">Te responderemos dentro de 24 horas.</p></div>';
+            } catch (err) {
+              btn.disabled = false;
+              btn.textContent = 'Enviar Mensaje →';
+              alert('Algo salió mal. Escríbenos a info@antiguarealestatedevelopment.com');
+                          }
+                        });
   </script>
 
   <style>

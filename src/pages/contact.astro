@@ -141,7 +141,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   </section>
 
   <script is:inline>
-    document.getElementById('contact-form').addEventListener('submit', function(e) {
+    document.getElementById('contact-form').addEventListener('submit', async function(e) {
       e.preventDefault();
       const name = document.getElementById('form-name').value;
       const email = document.getElementById('form-email').value;
@@ -163,10 +163,30 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         'not-sure': 'Not sure, need advice'
       };
       
-      const text = `Hi Luna! I'd like to get in touch.\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nInterest: ${interestLabels[interest] || interest}\nTimeline: ${timeline}\nConnection: ${connection}\nBudget: ${budget}\nProperty type: ${propType}\nPreferred area: ${area}\n\nMessage: ${message}`;
-      
-      window.open(`https://wa.me/50235716181?text=${encodeURIComponent(text)}`, '_blank');
-    });
+      const payload = {
+              name, email, phone,
+              interest: interestLabels[interest] || interest,
+              timeline, connection, budget, propType, area, message
+            };
+            const btn = e.target.querySelector('button[type="submit"]');
+            btn.disabled = true;
+            btn.textContent = 'Sending...';
+            try {
+              const r = await fetch('/api/lead', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              });
+              const j = await r.json();
+              if (!j.ok) throw new Error('send failed');
+              document.getElementById('contact-form').innerHTML =
+                '<div style="text-align:center;padding:24px 0;"><h3 style="font-size:20px;margin-bottom:8px;">Thanks, your message is on its way!</h3><p style="color:var(--color-text-secondary);">We\'ll get back to you within 24 hours.</p></div>';
+            } catch (err) {
+              btn.disabled = false;
+              btn.textContent = 'Send Message →';
+              alert('Something went wrong. Please email us at info@antiguarealestatedevelopment.com');
+            }
+          });
   </script>
 
   <style>
