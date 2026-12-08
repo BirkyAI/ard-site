@@ -54,6 +54,16 @@ const t = getTranslation('es');
               </select>
             </div>
             <div>
+              <label style="display:block;font-weight:500;margin-bottom:6px;font-size:14px;">Tu conexión con Antigua</label>
+              <select id="form-connection" required style="width:100%;padding:12px 16px;border:2px solid var(--color-border);border-radius:10px;font-size:15px;background:white;">
+                <option value="" disabled selected>Selecciona tu conexión</option>
+                <option value="Soy guatemalteco/a, vuelvo a casa">Soy guatemalteco/a, vuelvo a casa</option>
+                <option value="Soy nuevo/a en Antigua, aún no he visitado">Soy nuevo/a en Antigua, aún no he visitado</option>
+                <option value="Ya he visitado Antigua antes">Ya he visitado Antigua antes</option>
+                <option value="Ya vivo en Antigua">Ya vivo en Antigua</option>
+              </select>
+            </div>
+            <div>
               <label style="display:block;font-weight:500;margin-bottom:6px;font-size:14px;">Rango de presupuesto (en dólares)</label>
               <select id="form-budget" required style="width:100%;padding:12px 16px;border:2px solid var(--color-border);border-radius:10px;font-size:15px;background:white;">
                 <option value="" disabled selected>Selecciona tu presupuesto</option>
@@ -143,6 +153,7 @@ const t = getTranslation('es');
       const budget = document.getElementById('form-budget').value;
       const propType = document.getElementById('form-property-type').value;
       const area = document.getElementById('form-area').value;
+      const connection = document.getElementById('form-connection').value;
       const message = document.getElementById('form-message').value;
       
       const interestLabels = {
@@ -154,7 +165,7 @@ const t = getTranslation('es');
         'no-seguro': 'No estoy seguro, necesito consejo'
       };
       
-      const text = `Hola Luna! Me gustaría contactarte.\n\nNombre: ${name}\nCorreo: ${email}\nTeléfono: ${phone}\nInterés: ${interestLabels[interest] || interest}\nCronograma: ${timeline}\nPresupuesto: ${budget}\nTipo de propiedad: ${propType}\nZona: ${area}\n\nMensaje: ${message}`;
+      const text = `Hola Luna! Me gustaría contactarte.\n\nNombre: ${name}\nCorreo: ${email}\nTeléfono: ${phone}\nInterés: ${interestLabels[interest] || interest}\nCronograma: ${timeline}\nConexión: ${connection}\nPresupuesto: ${budget}\nTipo de propiedad: ${propType}\nZona: ${area}\n\nMensaje: ${message}`;
       
       window.open(`https://wa.me/50235716181?text=${encodeURIComponent(text)}`, '_blank');
     });
