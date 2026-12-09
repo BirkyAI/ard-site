@@ -16,11 +16,11 @@ Esta guía cubre todo lo que necesitás saber: desde elegir el mejor vecindario 
 
 ## ¿Por Qué Antigua Guatemala para una Casa de Vacaciones?
 
-Antigua no es solo un destino turístico. Es un lugar al que la gente regresa. El estatus de Patrimonio Mundial de la UNESCO protege su arquitectura colonial y sus calles empedradas, asegurando que el carácter que atrae a los visitantes se mantenga intacto. Al mismo tiempo, las comodidades modernas -- internet confiable, restaurantes internacionales, atención médica de calidad y una próspera comunidad de expatriados -- la convierten en una base cómoda para estadías prolongadas.
+Antigua no es solo un destino turístico. Es un lugar al que la gente regresa. El estatus de Patrimonio Mundial de la UNESCO protege su arquitectura colonial y sus calles empedradas, asegurando que el carácter que atrae a los visitantes se mantenga intacto. Al mismo tiempo, las comodidades modernas, internet confiable, restaurantes internacionales, atención médica de calidad y una próspera comunidad de expatriados, la convierten en una base cómoda para estadías prolongadas.
 
 El clima es otro gran atractivo. Antigua se encuentra a 1,500 metros sobre el nivel del mar, lo que le da temperaturas primaverales durante todo el año. No necesitás aire acondicionado ni calefacción en la mayoría de las casas. Tu casa de vacaciones es cómoda los 12 meses del año, y también lo son tus huéspedes.
 
-Para los compradores internacionales, Guatemala ofrece reglas claras de propiedad. Los extranjeros pueden comprar propiedades a su nombre con los mismos derechos que los ciudadanos guatemaltecos. No hay restricciones sobre la propiedad extranjera de tierras o casas dentro del país, con la única excepción de terrenos dentro de los 15 kilómetros de fronteras internacionales o costas -- una regla que no afecta a Antigua ni a las tierras altas centrales en absoluto.
+Para los compradores internacionales, Guatemala ofrece reglas claras de propiedad. Los extranjeros pueden comprar propiedades a su nombre con los mismos derechos que los ciudadanos guatemaltecos. No hay restricciones sobre la propiedad extranjera de tierras o casas dentro del país, con la única excepción de terrenos dentro de los 15 kilómetros de fronteras internacionales o costas, una regla que no afecta a Antigua ni a las tierras altas centrales en absoluto.
 
 ## Mejores Zonas para Casas de Vacaciones
 

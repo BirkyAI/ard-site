@@ -15,11 +15,11 @@ This guide covers everything you need to know: from choosing the right neighborh
 
 ## Why Antigua Guatemala for a Vacation Home?
 
-Antigua is not just a tourist destination. It is a place where people come back to. The city's UNESCO World Heritage status protects its colonial architecture and cobblestone streets, ensuring the character that draws visitors remains intact. At the same time, modern amenities -- reliable internet, international restaurants, quality healthcare, and a thriving expat community -- make it a comfortable base for extended stays.
+Antigua is not just a tourist destination. It is a place where people come back to. The city's UNESCO World Heritage status protects its colonial architecture and cobblestone streets, ensuring the character that draws visitors remains intact. At the same time, modern amenities such as reliable internet, international restaurants, quality healthcare, and a thriving expat community make it a comfortable base for extended stays.
 
 The climate is another major draw. Antigua sits at 1,500 meters (5,000 feet) above sea level, giving it spring-like temperatures year-round. No need for air conditioning or heating in most homes. Your vacation home is comfortable 12 months of the year, and so are your guests.
 
-For international buyers, Guatemala offers straightforward property ownership rules. Foreigners can buy property in their own name with the same rights as Guatemalan citizens. There are no restrictions on foreign ownership of land or homes within the country, with the sole exception of land within 15 kilometers of international borders or coastlines -- a rule that does not affect Antigua or the central highlands at all.
+For international buyers, Guatemala offers straightforward property ownership rules. Foreigners can buy property in their own name with the same rights as Guatemalan citizens. There are no restrictions on foreign ownership of land or homes within the country, with the sole exception of land within 15 kilometers of international borders or coastlines, a rule that does not affect Antigua or the central highlands at all.
 
 ## Best Neighborhoods for Vacation Homes
 

@@ -10,7 +10,7 @@ lang: "en"
 
 Antigua Guatemala has long been a magnet for North American buyers, but a growing number of European investors are discovering this colonial gem. British retirees, Spanish digital nomads, and German families are all finding their way to the foothills of Volcan de Agua.
 
-If you are a European buyer considering property in Antigua Guatemala, this guide covers what you need to know -- from visa pathways and financing to the best neighborhoods for your lifestyle.
+If you are a European buyer considering property in Antigua Guatemala, this guide covers what you need to know, from visa pathways and financing to the best neighborhoods for your lifestyle.
 
 ## Why European Buyers Are Choosing Antigua Guatemala
 
@@ -64,7 +64,7 @@ Antigua Guatemala's real estate market has shown consistent appreciation over th
 
 Rental yields are also attractive. A well-located colonial home or apartment can generate 6 to 8 percent annual return when rented furnished to expats or tourists. The long-term rental market is particularly strong, with unfurnished properties in Ciudad Vieja and Jocotenango renting quickly to local professionals and families.
 
-For European buyers looking for pre-construction opportunities, the [Los Apostoles project](/properties/los-apostoles/) offers phased payments during construction -- a structure that works well for buyers who want to spread their investment over 12 to 18 months.
+For European buyers looking for pre-construction opportunities, the [Los Apostoles project](/properties/los-apostoles/) offers phased payments during construction, a structure that works well for buyers who want to spread their investment over 12 to 18 months.
 
 ## Getting Started
 
