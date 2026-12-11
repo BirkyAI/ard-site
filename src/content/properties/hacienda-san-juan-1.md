@@ -1,7 +1,7 @@
 ---
 title: "Exclusive House for Sale in Hacienda San Juan"
 location: "Hacienda San Juan, Antigua Guatemala"
-price: 475000
+price: 445000
 beds: 4
 baths: 4
 area: "298m²"
@@ -62,7 +62,7 @@ A bright, newly finished home with a colonial feel in the exclusive Hacienda San
 - **Fine cedar wood details** in the doors, trim and ceiling beams
 - **298 m² of construction** on a 10 × 18 metre lot
 
-The asking price is US$475,000 plus taxes. Monthly HOA maintenance is Q400.
+The asking price is US$445,000 plus taxes. Monthly HOA maintenance is Q400.
 
 ## Location
 

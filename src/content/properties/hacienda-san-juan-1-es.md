@@ -1,7 +1,7 @@
 ---
 title: "Casa Exclusiva en Venta en Hacienda San Juan"
 location: "Hacienda San Juan, Antigua Guatemala"
-price: 475000
+price: 445000
 beds: 4
 baths: 4
 area: "298m²"
@@ -63,7 +63,7 @@ Una casa recién terminada y luminosa, con un estilo colonial acogedor, en el ex
 - **Finos detalles en madera de cedro** en puertas, molduras y vigas del techo
 - **298 m² de construcción** en un terreno de 10 × 18 metros
 
-El precio de venta es de US$475,000 más impuestos. El mantenimiento mensual del condominio es de Q400.
+El precio de venta es de US$445,000 más impuestos. El mantenimiento mensual del condominio es de Q400.
 
 ## Ubicación
 

@@ -1,7 +1,7 @@
 ---
 title: "Villa Magna for Sale in Antigua Guatemala"
 location: "Antigua Guatemala"
-price: 490000
+price: 460000
 beds: 4
 baths: 4
 area: "320m²"
@@ -63,7 +63,7 @@ The property is finished to a high standard, with colonial floors, high ceilings
 - **Parking**
 - **320 m² of construction** on two levels
 
-The asking price is US$490,000 plus taxes.
+The asking price is US$460,000 plus taxes.
 
 ## Location
 

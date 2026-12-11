@@ -1,7 +1,7 @@
 ---
 title: "Villa Real for Sale in Antigua Guatemala"
 location: "Antigua Guatemala"
-price: 660000
+price: 595000
 beds: 3
 baths: 3
 area: "440m²"
@@ -64,7 +64,7 @@ Each bedroom includes its own walk-in closet and bathroom, and the master bedroo
 - **Parking** for up to 4 vehicles
 - **440 m² of construction** on two levels
 
-The asking price is US$660,000 plus taxes. The home is move-in ready.
+The asking price is US$595,000 plus taxes. The home is move-in ready.
 
 ## Location
 

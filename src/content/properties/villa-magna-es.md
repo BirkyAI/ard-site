@@ -1,7 +1,7 @@
 ---
 title: "Villa Magna en Venta en Antigua Guatemala"
 location: "Antigua Guatemala"
-price: 490000
+price: 460000
 beds: 4
 baths: 4
 area: "320m²"
@@ -64,7 +64,7 @@ La propiedad está terminada con altos estándares, con pisos coloniales, techos
 - **Parqueo**
 - **320 m² de construcción** en dos niveles
 
-El precio de venta es de US$490,000 más impuestos.
+El precio de venta es de US$460,000 más impuestos.
 
 ## Ubicación
 

@@ -1,7 +1,7 @@
 ---
 title: "Villa Real en Venta en Antigua Guatemala"
 location: "Antigua Guatemala"
-price: 660000
+price: 595000
 beds: 3
 baths: 3
 area: "440m²"
@@ -65,7 +65,7 @@ Cada habitación incluye su propio walk-in closet y baño privado, y la master b
 - **Parqueo** para hasta 4 vehículos
 - **440 m² de construcción** en dos niveles
 
-El precio de venta es de US$660,000 más impuestos. La casa está lista para mudarse.
+El precio de venta es de US$595,000 más impuestos. La casa está lista para mudarse.
 
 ## Ubicación
 
