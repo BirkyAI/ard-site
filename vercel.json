@@ -85,6 +85,11 @@
       "permanent": true
     },
     {
+      "source": "/es/properties/rental-san-juan-del-obispo/",
+      "destination": "/es/properties/rental-san-juan-del-obispo-es/",
+      "permanent": true
+    },
+    {
       "source": "/es/neighborhoods/(.*)",
       "destination": "/neighborhoods/$1",
       "permanent": true
