@@ -4,12 +4,12 @@ location: "San Juan del Obispo, Sacatepéquez"
 price: 1200
 priceLabel: "$1,200/mes"
 beds: 3
-baths: 3
+baths: 4
 area: "11.25m x 7.25m"
 type: "rental"
 status: "En Renta"
 badge: "En Renta"
-description: "Casa completamente nueva de 3 habitaciones y 3 baños en dos niveles en San Juan del Obispo, cerca de Antigua Guatemala. Sin amueblar, contrato mínimo de 1 año. Garaje con portón eléctrico, cisterna de 6,000 litros, terraza con pérgola."
+description: "Casa completamente nueva de 3 habitaciones y 4 baños en dos niveles en San Juan del Obispo, cerca de Antigua Guatemala. Sin amueblar, contrato mínimo de 1 año. Garaje con portón eléctrico, cisterna de 6,000 litros, terraza con pérgola."
 image: "/images/properties/rental-san-juan-del-obispo/featured.jpg"
 alt: "Casa nueva de dos niveles color amarillo con balcones Julieta y techo de teja en renta en San Juan del Obispo, cerca de Antigua Guatemala"
 featured: false
@@ -62,10 +62,10 @@ Una casa completamente nueva de 3 habitaciones en **San Juan del Obispo**, un en
 
 ### Lo Que Incluye
 
-- **3 habitaciones, 3 baños**, distribución en dos niveles
+- **3 habitaciones, 4 baños**, distribución en dos niveles
 - **Sala, comedor, cocina, baño de servicio, garaje, patio pequeño**
 - **Terraza con pérgola** en el segundo nivel
-- **Cocina con estufa eléctrica y lavatrastos** (sin refrigerador, sin lavavajillas)
+- **Cocina con estufa de gas y lavatrastos** (sin refrigerador, sin lavavajillas)
 - **Garaje de 6 metros con portón eléctrico**
 - **Cisterna de 6,000 litros y bomba de agua de 1hp**, voltaje 120/240
 - **Cable e internet disponibles** al frente de la casa
