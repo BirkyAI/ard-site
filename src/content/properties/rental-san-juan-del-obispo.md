@@ -72,7 +72,7 @@ A brand new 3-bedroom home in **San Juan del Obispo**, a charming village just m
 ### Lease Terms
 
 - **1-year minimum** contract
-- **$1,200/month**, negotiable (minimum $900)
+- **$1,200/month**
 - **Unfurnished**
 
 ### Contact

@@ -73,7 +73,7 @@ Una casa completamente nueva de 3 habitaciones en **San Juan del Obispo**, un en
 ### Términos del Contrato
 
 - **Contrato mínimo de 1 año**
-- **$1,200/mes**, negociable (mínimo $900)
+- **$1,200/mes**
 - **Sin amueblar**
 
 ### Contacto
