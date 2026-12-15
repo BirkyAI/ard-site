@@ -26,6 +26,36 @@ export default async function handler(req, res) {
   const area = f(body.area);
   const message = f(body.message);
 
+  // ---- SPAM BLOCKLIST (return 200 WITHOUT alerting or writing) ----
+  // Website lead-form spam: same throwaway address / scam "claim" link across
+  // fake submissions. Drop silently so the spammer gets no signal.
+  const SPAM_EMAIL_DOMAINS = [
+    'example.com', 'exampletest.com', 'test.com',
+    'mailinator.com', 'guerrillamail.com', 'guerrillamail.net',
+    'tempmail.com', '10minutemail.com', 'yopmail.com', 'throwawaymail.com',
+  ];
+  const SPAM_EMAILS = ['elmercornett15@gmail.com'];
+  const SPAM_URL_DOMAINS = ['example.com', 'exampletest.com'];
+  const SPAM_PHONES = ['16536158050', '17590044760'];
+  function isSpam(b) {
+    try {
+      const email = String(b.email || '').toLowerCase().trim();
+      const msg = String(b.message || '').toLowerCase();
+      const phone = String(b.phone || '').replace(/\D/g, '');
+      const domain = email.split('@')[1] || '';
+      if (SPAM_EMAILS.includes(email)) return true;
+      if (SPAM_EMAIL_DOMAINS.some((d) => domain === d || domain.endsWith('.' + d))) return true;
+      if (SPAM_URL_DOMAINS.some((d) => msg.includes(d))) return true;
+      if (SPAM_PHONES.includes(phone)) return true;
+    } catch (e) { /* never let a check crash the intake */ }
+    return false;
+  }
+  if (isSpam(body)) {
+    console.log('[lead] spam blocked:', body.name, body.email);
+    res.status(200).json({ ok: true, spam: true });
+    return;
+  }
+
   // ---- 1. Telegram alert (primary) ----
   const token = process.env.LEAD_BOT_TOKEN;
   const chatId = process.env.LEAD_CHAT_ID;
