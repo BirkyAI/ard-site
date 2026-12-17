@@ -53,6 +53,16 @@ gallery:
   - "/images/properties/rental-san-juan-del-obispo/35.jpg"
   - "/images/properties/rental-san-juan-del-obispo/36.jpg"
   - "/images/properties/rental-san-juan-del-obispo/37.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/38.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/39.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/40.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/41.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/42.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/43.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/44.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/45.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/46.jpg"
+  - "/images/properties/rental-san-juan-del-obispo/47.jpg"
 ---
 
 ## About This Rental
