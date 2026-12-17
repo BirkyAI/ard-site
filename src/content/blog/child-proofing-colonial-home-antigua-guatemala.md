@@ -8,7 +8,7 @@ date: 2026-12-17
 lang: "en"
 ---
 
-Child-proofing a colonial house in Antigua Guatemala is not the same job as childproofing a modern home. The risks cluster in five places: water, stairs, height, gas and old wiring. A courtyard pool with no barrier, a stone stair to the azotea with no handrail, a low roof parapet, a propane cylinder a toddler can reach, and two-wire outlets without an earth are what send families to a clinic. Most can be made safe in a week, and most cost less than a new refrigerator.
+Child-proofing a colonial house in Antigua Guatemala is not the same job as childproofing a modern home. The risks cluster in five places: water, stairs, height, gas and old wiring. A courtyard pool with no barrier, a stone stair to the azotea with no handrail, a low roof parapet, a propane cylinder a toddler can reach, and two-wire outlets without an earth are what send families to a clinic. Most of it can be done in a week.
 
 ## Why does a colonial home need different child-proofing?
 

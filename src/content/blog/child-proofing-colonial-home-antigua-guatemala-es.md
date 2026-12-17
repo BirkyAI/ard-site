@@ -8,7 +8,7 @@ date: 2026-12-17
 lang: "es"
 ---
 
-Proteger una casa colonial en Antigua Guatemala no es el mismo trabajo que proteger una casa moderna. Los riesgos se concentran en cinco puntos: agua, gradas, altura, gas y cableado viejo. Una piscina en el patio sin barrera, una grada de piedra a la azotea sin pasamanos, un pretil bajo, un cilindro de gas al alcance de un niño y tomacorrientes de dos hilos sin tierra son las cosas que llevan a una familia a la clínica. La mayoría se corrige en una semana, y sale más barato que una refrigeradora nueva.
+Proteger una casa colonial en Antigua Guatemala no es el mismo trabajo que proteger una casa moderna. Los riesgos se concentran en cinco puntos: agua, gradas, altura, gas y cableado viejo. Una piscina en el patio sin barrera, una grada de piedra a la azotea sin pasamanos, un pretil bajo, un cilindro de gas al alcance de un niño y tomacorrientes de dos hilos sin tierra son las cosas que llevan a una familia a la clínica. La mayoría se corrige en una semana.
 
 ## ¿Por qué una casa colonial necesita otra protección?
 
