@@ -30,23 +30,57 @@ export default async function handler(req, res) {
   // Website lead-form spam: same throwaway address / scam "claim" link across
   // fake submissions. Drop silently so the spammer gets no signal.
   const SPAM_EMAIL_DOMAINS = [
-    'example.com', 'exampletest.com', 'test.com',
-    'mailinator.com', 'guerrillamail.com', 'guerrillamail.net',
-    'tempmail.com', '10minutemail.com', 'yopmail.com', 'throwawaymail.com',
+    'example.com', 'exampletest.com', 'test.com', 'testsite.com', 'testing.com',
+    'mailinator.com', 'guerrillamail.com', 'guerrillamail.net', 'guerrillamail.co.uk',
+    'tempmail.com', 'temp-mail.org', '10minutemail.com', 'yopmail.com',
+    'throwawaymail.com', 'dispostable.com', 'mytemp.email', 'fakemail.net',
+    '24mail.top', 'getnada.com', 'inboxbear.com', 'spam4.me', 'trashmail.com',
   ];
-  const SPAM_EMAILS = ['elmercornett15@gmail.com'];
-  const SPAM_URL_DOMAINS = ['example.com', 'exampletest.com'];
+  const SPAM_EMAILS = ['elmercornett15@gmail.com', 'laura@tourism-times.com'];
+  const SPAM_URL_DOMAINS = [
+    'example.com', 'exampletest.com', 'tourism-times.com', 'tourist.com',
+    'claim', 'claimit', 'joinnow', 'opendrop', 'freelisting', 'free-publication',
+  ];
   const SPAM_PHONES = ['16536158050', '17590044760'];
+  // Link-in-message: real buyers do not paste URLs into a lead form. If the
+  // message carries any link or web address (http, www., or a bare dot-domain
+  // with a known TLD), treat it as spam. A short allowlist lets through only
+  // domains Luna has explicitly approved if ever needed.
+  const LINK_ALLOW = [];
+  function hasLink(s) {
+    const t = String(s || '');
+    // Actual URL shapes only: an http(s) scheme, a www. prefix, or a hostname
+    // immediately followed by a path (/...). A bare dot-TLD alone (e.g. the
+    // end of an email address like "maria@hermail.com") has no scheme, no
+    // www., and no path, so it is NOT treated as a link and the lead passes.
+    if (/https?:\/\/|www\.|(?:[a-z0-9-]+\.)+(?:com|net|org|io|info|biz|mx|es)(?:\.gt)?\//i.test(t)) {
+      return !LINK_ALLOW.some((d) => t.includes(d));
+    }
+    return false;
+  }
+  // Directory / catalogue / free-publication solicitation pitch: "add your
+  // business to our catalogue, it is free, no commission". A real buyer never
+  // cold-pitches a listing.
+  function isDirectoryPitch(s) {
+    const m = String(s || '').toLowerCase();
+    return /(add|list|feature).{0,25}(catalogue|directory|publication|platform).{0,40}(free|no commission)/i.test(m)
+      || /free.{0,20}(listing|publication|catalogue|directory)/i.test(m);
+  }
   function isSpam(b) {
     try {
       const email = String(b.email || '').toLowerCase().trim();
       const msg = String(b.message || '').toLowerCase();
       const phone = String(b.phone || '').replace(/\D/g, '');
       const domain = email.split('@')[1] || '';
+      // combine all free-text fields for link / pitch detection (a spammer can
+      // drop the link in name or interest, not just the message box)
+      const allText = [b.name, b.message, b.interest, b.connection, b.area].join(' ').toLowerCase();
       if (SPAM_EMAILS.includes(email)) return true;
-      if (SPAM_EMAIL_DOMAINS.some((d) => domain === d || domain.endsWith('.' + d))) return true;
-      if (SPAM_URL_DOMAINS.some((d) => msg.includes(d))) return true;
       if (SPAM_PHONES.includes(phone)) return true;
+      if (SPAM_EMAIL_DOMAINS.some((d) => domain === d || domain.endsWith('.' + d))) return true;
+      if (SPAM_URL_DOMAINS.some((d) => allText.includes(d))) return true;
+      if (hasLink(allText)) return true;
+      if (isDirectoryPitch(msg)) return true;
     } catch (e) { /* never let a check crash the intake */ }
     return false;
   }
