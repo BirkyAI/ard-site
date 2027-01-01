@@ -41,6 +41,7 @@ gallery:
   - "/images/properties/villa-real/26.jpg"
   - "/images/properties/villa-real/27.jpg"
   - "/images/properties/villa-real/28.jpg"
+  - "/images/properties/villa-real/29.jpg"
 ---
 
 ## About This Property
