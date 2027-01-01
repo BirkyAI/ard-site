@@ -7,8 +7,8 @@ baths: 3
 area: "440m²"
 status: "For Sale"
 badge: "For Sale"
-image: "/images/properties/villa-real/featured.jpg"
-alt: "The front exterior of a white colonial home with a blue gate and landscaped driveway, in Villa Real near Antigua Guatemala"
+image: "/images/properties/villa-real/29.jpg"
+alt: "The illuminated swimming pool of Villa Real at night, glowing turquoise under the walls and volcanic sky in Antigua Guatemala"
 featured: false
 hidden: false
 date: 2026-11-12
