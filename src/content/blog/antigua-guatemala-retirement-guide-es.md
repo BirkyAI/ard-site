@@ -1,5 +1,5 @@
 ---
-title: "Jubilación en Antigua Guatemala 2026"
+title: "Jubilación en Antigua Guatemala 2027"
 tag: "Relocation"
 excerpt: "Descubre por qué los jubilados eligen Antigua Guatemala: vida asequible, salud de clase mundial, clima primaveral y una comunidad de expatriados acogedora."
 image: "/images/blog/ai-generated/antigua-guatemala-retirement-guide.jpg"
@@ -12,7 +12,7 @@ lang: "es"
 
 Antigua Guatemala se posiciona consistentemente entre los mejores destinos de jubilación en Centroamérica, y por buenas razones. Esta ciudad Patrimonio de la Humanidad por la UNESCO ofrece a los jubilados una combinación poco común: **costo de vida asequible**, una vibrante comunidad de expatriados, clima primaveral durante todo el año a 1,500 metros de altitud, y acceso a atención médica moderna, todo envuelto en uno de los entornos coloniales más hermosos de las Américas.
 
-Ya sea que te atraigan las calles empedradas, las impresionantes vistas a los volcanes o la perspectiva de vivir cómodamente con un ingreso fijo, esta guía cubre todo lo que necesitas saber sobre jubilarte en Antigua Guatemala en 2026.
+Ya sea que te atraigan las calles empedradas, las impresionantes vistas a los volcanes o la perspectiva de vivir cómodamente con un ingreso fijo, esta guía cubre todo lo que necesitas saber sobre jubilarte en Antigua Guatemala en 2027.
 
 ## Costo de vida: ¿qué tan lejos llega tu pensión?
 
@@ -20,15 +20,15 @@ Uno de los mayores atractivos para los jubilados es lo lejos que rinde una pensi
 
 ### Presupuesto cómodo de jubilado (soltero)
 
-- **Renta (apartamento colonial amueblado de 2 habitaciones):** $600 – $1,200 USD
+- **Renta (apartamento colonial amueblado de 2 habitaciones):** $700 – $1,300 USD
 - **Supermercado y comidas fuera:** $300 – $500 USD
 - **Servicios (electricidad, agua, internet):** $80 – $150 USD
 - **Salud (seguro privado):** $100 – $250 USD
 - **Transporte (caminar + taxi ocasional):** $50 – $100 USD
 - **Entretenimiento y vida social:** $150 – $300 USD
-- **Total:** **$1,280 – $2,500 USD**
+- **Total:** **$1,380 – $2,600 USD**
 
-Una pareja puede vivir muy cómodamente con **$2,000–$3,500 USD al mes**, incluyendo cenas regulares fuera, excursiones de fin de semana y un servicio doméstico que viene varias veces a la semana, un lujo común y asequible en Antigua.
+Una pareja puede vivir muy cómodamente con **$2,400–$3,600 USD al mes**, incluyendo cenas regulares fuera, excursiones de fin de semana y un servicio doméstico que viene varias veces a la semana, un lujo común y asequible en Antigua. Los rangos aquí se verificaron contra anuncios de alquiler actuales en Antigua y análisis de costo de vida de 2026 en diciembre de 2026.
 
 Compara eso con destinos populares de jubilación en EE.UU. como Scottsdale o Charleston, donde un estilo de vida similar podría costar $5,000–$7,000 USD mensuales. En Antigua, tus ahorros de jubilación podrían durar dos o tres veces más.
 
@@ -116,6 +116,29 @@ El centro de Antigua es altamente caminable. Para viajes a Ciudad de Guatemala o
 ### Clima
 
 Espera temperaturas diurnas entre 21–27°C (70–80°F) durante todo el año con noches frescas de 10–15°C (50°F). La temporada de lluvias (mayo a octubre) trae aguaceros por la tarde, pero las mañanas suelen ser soleadas y despejadas. No se necesita calefacción ni aire acondicionado, otro ahorro de costos.
+
+## Qué cuesta realmente una semana típica de jubilado en Antigua
+
+Los presupuestos son abstractos hasta que los llenas con una semana real. Esto es lo que cuesta una semana cómoda para una pareja jubilada que alquila en Antigua, con precios de diciembre de 2026.
+
+- **Vivienda:** una casa colonial amueblada de dos habitaciones en el centro o cerca de él, unos $950 USD al mes, o aproximadamente $220 a la semana
+- **Comida:** una compra semanal en el Mercado Central más algunas comidas fuera, unos $300 a la semana, incluyendo un domingo largo de almuerzo
+- **Salud:** dos planes privados para una pareja mayor de 65 años, unos $340 USD al mes, o $80 a la semana
+- **Transporte:** una carga de combustible semanal para el auto, o un puñado de viajes en tuk-tuk y shuttle para una pareja que camina a todos lados
+- **Ayuda doméstica:** una persona de limpieza dos veces por semana a tarifas locales, el único extra que la mayoría de los jubilados dice que no dejaría
+
+Eso deja una semana cómoda de pareja entre unos $600 y $850 USD en total, y un mes entre $2,400 y $3,600, y es por eso que tantos jubilados descubren que su pensión rinde más aquí de lo que esperaban en su país.
+
+## Preguntas frecuentes sobre jubilarse en Antigua Guatemala
+
+**¿Puedo jubilarme en Antigua Guatemala solo con el Seguro Social?**
+Muchas veces sí, si estás cómodo alquilando en lugar de comprar. Un jubilado soltero puede vivir bien con unos $1,400 a $2,200 USD al mes, y una pareja con unos $2,400 a $3,600, incluyendo renta, comida, servicios y seguro médico privado. Para muchas personas, el pago del Seguro Social de una pareja cubre el extremo bajo de ese rango.
+
+**¿Necesito comprar una propiedad para jubilarme en Antigua?**
+No. La mayoría de los jubilados alquila durante el primer año o dos mientras conoce los barrios y las temporadas. Alquilar primero también te mantiene flexible sobre dónde comprar después, y los alquileres amueblados son la norma, así que puedes llegar con poco más que maletas.
+
+**¿Cómo debería ser una primera visita antes de decidirme?**
+Ven al menos dos semanas, idealmente en una temporada distinta a la de tu última visita. Camina los barrios a distintas horas, maneja la ruta hasta el hospital privado, pasa una mañana en el mercado y conoce a un par de jubilados de largo plazo. Alquila un mes o dos antes de comprar cualquier cosa.
 
 ## Tu jubilación comienza aquí
 

@@ -55,7 +55,7 @@ Common medications cost significantly less. A course of antibiotics that might c
 
 Antigua has ambulance services, though response times can vary. For critical emergencies, the Hospital Nacional de Antigua provides 24/7 emergency care. Many expats keep the contact information for private ambulance services and their nearest hospital saved on their phones.
 
-Guatemala's emergency number is **110** for police and **123** for firefighters. For medical emergencies, calling the hospital directly is often faster than waiting for a dispatched ambulance.
+Guatemala has no single 911-style number, so save the ones you actually need before you need them. **110** reaches the National Civil Police, **122** is the volunteer fire brigade (Bomberos Voluntarios) and the number most people call for an ambulance, **123** is the municipal fire brigade (Bomberos Municipales), **125** is the Guatemalan Red Cross, which also runs ambulances, and **119** reaches CONRED, the national disaster agency for floods, landslides and earthquakes. Every one of these numbers is free from any phone, including a prepaid line with no credit. For a medical emergency, calling the hospital directly is often faster than waiting for a dispatched ambulance.
 
 ## Tips for Managing Healthcare as an Expat
 
@@ -64,6 +64,20 @@ Guatemala's emergency number is **110** for police and **123** for firefighters.
 - **Keep a medication list.** Active ingredients may go by different names in Guatemala. Know the generic names of your prescriptions.
 - **Consider a medical evacuation plan.** For rare but serious emergencies, services like Global Rescue or Medjet can arrange transport to a facility of your choice.
 - **Ask your neighbors.** The expat community in Antigua is tight-knit and generous with recommendations for trusted doctors, dentists, and specialists.
+
+## Frequently Asked Questions About Healthcare in Antigua Guatemala
+
+**Do I need health insurance to see a doctor in Guatemala?**
+No. Private clinics and hospitals treat you as a paying patient and you settle the bill on the spot, usually in cash or by card. Insurance matters for hospital stays, surgery and anything serious, not for a routine visit. Many expats carry a local plan for major care and simply pay out of pocket for consultations and prescriptions.
+
+**Does Medicare cover healthcare in Guatemala?**
+No. Original Medicare does not pay for care received outside the United States, and most US Medicare Advantage plans do not either, apart from narrow emergency cases. If you keep Medicare, treat it as cover for trips back home and buy a separate local or international plan for your day-to-day care in Antigua.
+
+**Do doctors in Antigua speak English?**
+Many do, especially in private practice and at the larger hospitals in Guatemala City. Public clinics run in Spanish, so a translation app, a bilingual friend or a few weeks of Spanish lessons make everyday care much easier. Dentists and specialists who trained abroad are the most likely to work in English.
+
+**What does a first visit actually cost?**
+A general consultation runs about Q250–Q500 ($33–$66 USD) at a private clinic, and a specialist sits in the same range. You leave with a written prescription, and most pharmacies in the centre fill it in minutes.
 
 ## Why Healthcare Is One More Reason Antigua Makes Sense
 

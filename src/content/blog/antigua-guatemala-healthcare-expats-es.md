@@ -56,7 +56,7 @@ Los medicamentos comunes cuestan significativamente menos. Un tratamiento de ant
 
 Antigua cuenta con servicios de ambulancia, aunque los tiempos de respuesta pueden variar. Para emergencias críticas, el Hospital Nacional de Antigua proporciona atención de emergencia 24/7. Muchos expatriados guardan en sus teléfonos la información de contacto de servicios privados de ambulancia y su hospital más cercano.
 
-El número de emergencia de Guatemala es **110** para la policía y **123** para los bomberos. Para emergencias médicas, llamar directamente al hospital es frecuentemente más rápido que esperar una ambulancia despachada.
+Guatemala no tiene un número único tipo 911, así que guarda los que de verdad vas a necesitar antes de necesitarlos. **110** comunica con la Policía Nacional Civil, **122** es el cuerpo de Bomberos Voluntarios y el número que más se usa para pedir una ambulancia, **123** son los Bomberos Municipales, **125** es la Cruz Roja Guatemalteca, que también cuenta con ambulancias, y **119** comunica con CONRED, la agencia nacional de gestión de desastres para inundaciones, deslaves y terremotos. Todos estos números son gratuitos desde cualquier teléfono, incluso desde una línea prepago sin saldo. Para una emergencia médica, llamar directamente al hospital suele ser más rápido que esperar una ambulancia despachada.
 
 ## Consejos para manejar tu salud como expatriado
 
@@ -65,6 +65,20 @@ El número de emergencia de Guatemala es **110** para la policía y **123** para
 - **Mantén una lista de medicamentos.** Los ingredientes activos pueden tener nombres diferentes en Guatemala. Conoce los nombres genéricos de tus recetas.
 - **Considera un plan de evacuación médica.** Para emergencias raras pero graves, servicios como Global Rescue o Medjet pueden organizar el transporte a una instalación de tu elección.
 - **Pregunta a tus vecinos.** La comunidad de expatriados en Antigua es unida y generosa con recomendaciones de médicos, dentistas y especialistas de confianza.
+
+## Preguntas frecuentes sobre la salud en Antigua Guatemala
+
+**¿Necesito un seguro médico para ver a un doctor en Guatemala?**
+No. Las clínicas y hospitales privados te atienden como paciente particular y pagas la cuenta en el momento, normalmente en efectivo o con tarjeta. El seguro importa para hospitalizaciones, cirugías y cualquier cosa grave, no para una consulta de rutina. Muchos expatriados contratan un plan local para la atención mayor y simplemente pagan de su bolsillo las consultas y los medicamentos.
+
+**¿Cubre Medicare la atención médica en Guatemala?**
+No. El Medicare original no paga la atención recibida fuera de Estados Unidos, y la mayoría de los planes Medicare Advantage tampoco, salvo casos de emergencia muy concretos. Si mantienes Medicare, úsalo como cobertura para tus viajes a casa y contrata un plan local o internacional aparte para tu atención diaria en Antigua.
+
+**¿Hablan inglés los médicos en Antigua?**
+Muchos sí, sobre todo en la práctica privada y en los hospitales grandes de Ciudad de Guatemala. Las clínicas públicas funcionan en español, así que una app de traducción, un amigo bilingüe o unas semanas de clases de español facilitan mucho la atención cotidiana. Los dentistas y especialistas formados en el extranjero son los que más probablemente atiendan en inglés.
+
+**¿Cuánto cuesta una primera consulta?**
+Una consulta general cuesta entre Q250 y Q500 ($33 a $66 USD) en una clínica privada, y un especialista está en el mismo rango. Sales con una receta escrita, y la mayoría de las farmacias del centro la surten en minutos.
 
 ## Por qué la salud es una razón más para elegir Antigua
 

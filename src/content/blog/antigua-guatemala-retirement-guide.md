@@ -11,7 +11,7 @@ date: 2026-06-18
 
 Antigua Guatemala consistently ranks among the top retirement destinations in Central America, and for good reason. This UNESCO World Heritage city offers retirees a rare combination: **affordable cost of living**, a vibrant expat community, year-round spring-like weather at 5,000 feet elevation, and access to modern healthcare, all wrapped in one of the most beautiful colonial settings in the Americas.
 
-Whether you're drawn by the cobblestone streets, the stunning volcano views, or the prospect of living comfortably on a fixed income, this guide covers everything you need to know about retiring in Antigua Guatemala in 2026.
+Whether you're drawn by the cobblestone streets, the stunning volcano views, or the prospect of living comfortably on a fixed income, this guide covers everything you need to know about retiring in Antigua Guatemala in 2027.
 
 ## Cost of Living: How Far Does Your Retirement Go?
 
@@ -21,15 +21,15 @@ One of the biggest draws for retirees is how far a pension or Social Security ch
 
 | Category | Monthly Cost (USD) |
 |----------|-------------------|
-| Rent (2BR furnished colonial) | $600 – $1,200 |
+| Rent (2BR furnished colonial) | $700 – $1,300 |
 | Groceries & dining out | $300 – $500 |
 | Utilities (electric, water, internet) | $80 – $150 |
 | Healthcare (private insurance) | $100 – $250 |
 | Transportation (walking + occasional taxi) | $50 – $100 |
 | Entertainment & social life | $150 – $300 |
-| **Total** | **$1,280 – $2,500** |
+| **Total** | **$1,380 – $2,600** |
 
-A couple can live very comfortably on **$2,000–$3,500 per month**, including regular dining out, weekend excursions, and a housekeeper who comes several times a week, a common and affordable luxury in Antigua.
+A couple can live very comfortably on **$2,400–$3,600 per month**, including regular dining out, weekend excursions, and a housekeeper who comes several times a week, a common and affordable luxury in Antigua. Ranges here were re-checked against current Antigua rental listings and 2026 cost-of-living reviews in December 2026.
 
 Compare that to popular U.S. retirement spots like Scottsdale or Charleston, where a similar lifestyle might cost $5,000–$7,000 monthly. In Antigua, your retirement savings could last two to three times longer.
 
@@ -117,6 +117,29 @@ Central Antigua is highly walkable. For trips to Guatemala City or the airport, 
 ### Climate
 
 Expect daytime temperatures between 70–80°F (21–27°C) year-round with cool evenings in the 50s°F (10–15°C). The rainy season (May–October) brings afternoon showers, but mornings are typically sunny and clear. No heating or air conditioning is needed, another cost savings.
+
+## What a Typical Retiree Week Actually Costs in Antigua
+
+Budgets are abstract until you fill them in with a real week. Here is what a comfortable week looks like for a retired couple renting in Antigua, priced in December 2026.
+
+- **Housing:** a two-bedroom furnished colonial home in or near the centre, about $950 a month, or roughly $220 a week
+- **Food:** a weekly shop at the Central Market plus a few meals out, around $300 for the week including one long Sunday lunch
+- **Health:** two private plans for a couple over 65, about $340 a month, or $80 a week
+- **Transport:** a weekly fuel fill for a car, or a handful of tuk-tuk and shuttle rides for a couple who walk everywhere
+- **Home help:** a housekeeper twice a week at local rates, the one extra most retirees say they would not give up
+
+That puts a comfortable couple week between roughly $600 and $850 all in, and a month between $2,400 and $3,600, which is why so many retirees find a pension goes further here than they expected back home.
+
+## Frequently Asked Questions About Retiring in Antigua Guatemala
+
+**Can I retire in Antigua Guatemala on Social Security alone?**
+Often, yes, if you are comfortable renting rather than buying. A single retiree can live well on about $1,400 to $2,200 a month, and a couple on roughly $2,400 to $3,600 including rent, food, utilities and private health cover. A US Social Security payment for a couple clears the lower end of that range for many people.
+
+**Do I need to own property to retire in Antigua?**
+No. Most retirees rent for the first year or two while they learn the neighborhoods and the seasons. Renting first also keeps you flexible on where you eventually buy, and furnished rentals are the norm, so you can arrive with little more than suitcases.
+
+**What should a first visit look like before I commit?**
+Come for at least two weeks, ideally in a different season from the last time you visited. Walk the neighborhoods at different hours, drive the route to the private hospital, spend a morning at the market, and meet a couple of long-term retirees. Book a rental for a month or two before you buy anything.
 
 ## Your Retirement Starts Here
 
